@@ -14,7 +14,7 @@ class TwigService extends ServiceProvider
 
     public function boot()
     {
-        $loader = new \Twig\Loader\FilesystemLoader('templates');
+        $loader = new \Twig\Loader\FilesystemLoader('../templates');
         $this->service = new \Twig\Environment($loader, []);
     }
 
