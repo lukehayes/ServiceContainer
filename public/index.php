@@ -1,15 +1,15 @@
 <?php
-require "vendor/autoload.php";
+require "../vendor/autoload.php";
 
 use ServiceContainer\ServiceContainer;
-use Services\TwigService;
-use Services\DoctrineService;
-use Services\FormService;
+use ServiceContainer\Services\TwigService;
+use ServiceContainer\Services\DoctrineService;
+use ServiceContainer\Services\FormService;
 
 $c = new ServiceContainer();
-$c->register('twig', TwigService::class);
+$c->register('twig',     TwigService::class);
 $c->register('doctrine', DoctrineService::class);
-$c->register('form', FormService::class);
+$c->register('form',     FormService::class);
 
 
 $form = $c->get('form');
