@@ -76,4 +76,14 @@ class ServiceContainer implements ContainerInterface
             return true;
         }
     }
+
+    /**
+     * Get the services array.
+     *
+     * @return array.
+     */
+	public function getServices() : array
+	{
+		return $this->services;
+	}
 }
