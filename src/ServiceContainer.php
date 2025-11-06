@@ -1,9 +1,9 @@
 <?php
-namespace ServiceContainer;
+namespace LDH\ServiceContainer;
 
 use Psr\Container\ContainerInterface; 
-use ServiceContainer\Exception\ServiceNotFoundException;
-use ServiceContainer\ServiceProvider;
+use LDH\ServiceContainer\Exception\ServiceNotFoundException;
+use LDH\ServiceContainer\ServiceProvider;
 
 /**
  * Service Container holds all of the services that extend ServiceContainer\ServiceProvider and

@@ -1,5 +1,5 @@
 <?php 
-namespace ServiceContainer;
+namespace LDH\ServiceContainer;
 
 /**
  * ServiceProvider is an wrapper class based around the Adapter Pattern.

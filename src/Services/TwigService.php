@@ -1,7 +1,7 @@
 <?php
-namespace ServiceContainer\Services;
+namespace LDH\ServiceContainer\Services;
 
-use ServiceContainer\ServiceProvider;
+use LDH\ServiceContainer\ServiceProvider;
 
 /**
  * Twig service provider adds the twig templating library available
@@ -14,6 +14,7 @@ class TwigService extends ServiceProvider
 
     public function boot()
     {
+	echo(1);
         $loader = new \Twig\Loader\FilesystemLoader('../templates');
         $this->service = new \Twig\Environment($loader, []);
     }

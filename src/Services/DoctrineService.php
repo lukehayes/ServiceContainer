@@ -1,7 +1,7 @@
 <?php
-namespace ServiceContainer\Services;
+namespace LDH\ServiceContainer\Services;
 
-use ServiceContainer\ServiceProvider;
+use LDH\ServiceContainer\ServiceProvider;
 use Doctrine\DBAL\DriverManager;
 
 /**

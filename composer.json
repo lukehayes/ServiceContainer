@@ -1,9 +1,8 @@
 {
-    "name": "lukehayes/service-container",
+    "name": "ldh/service-container",
     "authors": [
         {
-            "name": "lukehayes",
-            "email": "lukepurplehayes@gmail.com"
+            "name": "ldh"
         }
     ],
     "require": {
@@ -15,8 +14,7 @@
 
     "autoload": {
         "psr-4":{
-            "ServiceContainer\\" : "src/",
-            "ServiceContainer\\Services\\" : "src/Services/"
+            "LDH\\ServiceContainer\\" : "src/"
         }
     },
     "require-dev": {

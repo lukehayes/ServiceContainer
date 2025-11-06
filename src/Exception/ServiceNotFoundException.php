@@ -1,5 +1,5 @@
 <?php
-namespace ServiceContainer\Exception;
+namespace LDH\ServiceContainer\Exception;
 
 use Exception;
 use Psr\Container\NotFoundExceptionInterface;

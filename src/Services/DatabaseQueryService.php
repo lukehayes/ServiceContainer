@@ -1,8 +1,8 @@
 <?php
-namespace ServiceContainer\Service;
+namespace LDH\ServiceContainer\Service;
 
-use ServiceContainer\ServiceProvider;
-use ServiceContainer\Service\DoctrineService;
+use LDH\ServiceContainer\ServiceProvider;
+use LDH\ServiceContainer\Service\DoctrineService;
 
 /**
  * Retrieve a connection to the database through the Doctrine Service class.

@@ -3,7 +3,7 @@
 namespace Tests\Unit;
 
 use PHPUnit\Framework\TestCase;
-use ServiceContainer\ServiceContainer;
+use LDH\ServiceContainer\ServiceContainer;
 
 class ServiceContainerTest extends TestCase
 {
