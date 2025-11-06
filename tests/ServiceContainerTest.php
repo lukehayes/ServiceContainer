@@ -19,4 +19,10 @@ class ServiceContainerTest extends TestCase
 		$services = $this->container->getServices();
 		$this->assertIsArray($services);
 	}
+
+	public function test_can_register_default_services()
+	{
+		$services = $this->container->getServices();
+		$this->assertArrayHasKey('twig', $services);
+	}
 }
